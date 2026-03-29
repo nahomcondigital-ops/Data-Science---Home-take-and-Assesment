@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Take-Home Assessment — Data Scientist</title>
+<style>
+  body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1a1a1a; line-height: 1.6; max-width: 700px; margin: 0 auto; padding: 40px 20px; }
+  h1 { font-size: 22px; font-weight: 600; margin-bottom: 4px; }
+  h2 { font-size: 16px; font-weight: 600; margin-top: 28px; margin-bottom: 8px; }
+  .subtitle { font-size: 13px; color: #666; margin-bottom: 28px; }
+  .box { background: #f5f5f5; border-radius: 6px; padding: 16px 20px; margin: 20px 0; }
+  .box-warn { background: #fff8e1; border-left: 3px solid #f9a825; }
+  .box-info { background: #e8f4fd; border-left: 3px solid #1976d2; }
+  ol li { margin-bottom: 10px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; margin: 12px 0; }
+  th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #eee; }
+  th { background: #f5f5f5; font-weight: 600; }
+  code { background: #f0f0f0; padding: 1px 5px; border-radius: 3px; font-size: 13px; }
+
+  /* Start gate */
+  #start-gate { text-align: center; padding: 80px 20px; }
+  #start-gate h1 { font-size: 26px; margin-bottom: 12px; }
+  #start-gate p { font-size: 15px; color: #555; margin-bottom: 32px; }
+  #start-btn { background: #1976d2; color: #fff; border: none; padding: 16px 48px; font-size: 18px; font-weight: 600; border-radius: 6px; cursor: pointer; }
+  #start-btn:hover { background: #1565c0; }
+
+  /* Timer bar */
+  #timer-bar { position: fixed; top: 0; left: 0; right: 0; background: #f5f5f5; border-bottom: 1px solid #ddd; padding: 8px 20px; display: none; z-index: 100; }
+  #timer-bar .inner { max-width: 700px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; font-size: 14px; }
+  #timer-display { font-weight: 700; font-size: 18px; font-variant-numeric: tabular-nums; }
+  #timer-display.warning { color: #f9a825; }
+  #timer-display.danger { color: #d32f2f; }
+  #session-code-display { font-family: monospace; background: #e8f4fd; padding: 2px 8px; border-radius: 3px; }
+
+  /* Assessment content */
+  #assessment { display: none; padding-top: 50px; }
+</style>
+</head>
+<body>
+
+<!-- START GATE -->
+<div id="start-gate">
+  <h1>Take-Home Assessment</h1>
+  <p>Data Scientist Position — Alchemy Hedge, Inc.</p>
+  <p>When you click the button below, a 40-minute timer will start.<br>
+  Make sure you have your data science tool open and ready before you begin.</p>
+  <button id="start-btn" onclick="startAssessment()">Start Assessment</button>
+</div>
+
+<!-- TIMER BAR -->
+<div id="timer-bar">
+  <div class="inner">
+    <span>Session: <span id="session-code-display"></span></span>
+    <span id="timer-display">40:00</span>
+  </div>
+</div>
+
+<!-- ASSESSMENT CONTENT (hidden until start) -->
+<div id="assessment">
+
+<h1>Take-Home Assessment</h1>
+<div class="subtitle">Data Scientist Position — Alchemy Hedge, Inc.</div>
+
+<div class="box box-info">
+  <strong>Time limit:</strong> 40 minutes (timer is running above)<br>
+  Use the data science tool you are most comfortable with (Jupyter, MATLAB, R Studio, Power BI, Tableau, SPSS, Stata, Hex, Looker, LabVIEW, or any other).
+</div>
+
+<h2>The Dataset</h2>
+<p>The file <code>sales_data.csv</code> was included in the zip you downloaded — six months of retail sales data from 8 stores across 4 Ethiopian cities. The data has problems. That is intentional.</p>
+
+<table>
+  <tr><th>Column</th><th>Description</th></tr>
+  <tr><td>date</td><td>Transaction date</td></tr>
+  <tr><td>store_id</td><td>Store identifier (S001–S008)</td></tr>
+  <tr><td>product</td><td>Product name</td></tr>
+  <tr><td>category</td><td>Product category</td></tr>
+  <tr><td>units_sold</td><td>Number of units sold</td></tr>
+  <tr><td>unit_price</td><td>Price per unit (ETB)</td></tr>
+  <tr><td>revenue</td><td>Total revenue for the transaction (ETB)</td></tr>
+  <tr><td>region</td><td>City/region of the store</td></tr>
+</table>
+
+<h2>Your Task</h2>
+<p>Complete all six steps. Work through them in order — do not skip ahead.</p>
+<ol>
+  <li><strong>Label your work.</strong> At the very top of your working file, type exactly: <code>## Assessment: [Your Full Name] — Session <span class="session-code-inline"></span></code></li>
+  <li><strong>Inspect the data.</strong> Before cleaning anything, write down what you notice about the data. List every problem or oddity you see. Be specific — name the column, describe the issue, give an example row if possible.</li>
+  <li><strong>Clean the data.</strong> Fix or handle each issue you listed above. After each fix, write one sentence explaining what you did and why. Keep your cleaning notes inline with your work, not at the end.</li>
+  <li><strong>Find one insight.</strong> Create one chart or visualization that shows something interesting in the cleaned data. Write one sentence explaining what it shows.</li>
+  <li><strong>Calculate a summary.</strong> Produce a table showing total revenue by region, sorted highest to lowest.</li>
+  <li><strong>Process log.</strong> At the bottom of your file, answer these three questions:
+    <ul>
+      <li>How many minutes did this take you? (Be honest — we are not scoring speed.)</li>
+      <li>Which step took the longest, and why?</li>
+      <li>Was there anything you noticed but chose not to fix? Why?</li>
+    </ul>
+  </li>
+</ol>
+
+<div class="box">
+  <strong>For GUI tools</strong> (Power BI, Tableau): Write your inspection notes, cleaning notes, and process log in a separate text file and submit it alongside your dashboard/workbook.
+</div>
+
+<h2>What to Submit</h2>
+<ul>
+  <li>Your working file (notebook, workbook, dashboard, script — whatever you used)</li>
+  <li>For GUI tools: a separate text file with your notes (inspection, cleaning, process log)</li>
+</ul>
+
+<div class="box box-warn">
+  <strong>Important:</strong> We will review your work for completeness. All six steps must be present. Submissions missing the inspection notes (Step 2), inline cleaning notes (Step 3), or process log (Step 6) will not be considered.
+</div>
+
+<h2>Rules</h2>
+<ul>
+  <li>40 minutes maximum. It is fine to finish early.</li>
+  <li>You may use Google or documentation. You may not use AI assistants (ChatGPT, Copilot, etc.).</li>
+  <li>Use whichever tool you listed on your application. If you listed multiple, pick your strongest.</li>
+  <li>Do not overthink this. We want to see how you work, not a perfect analysis.</li>
+</ul>
+
+<h2>How to Send</h2>
+<p>Email your working file to: <strong>abenezer@alchemy.et</strong></p>
+<p>Subject line: <strong>Take-Home — [Your Full Name] — <span class="session-code-inline"></span></strong></p>
+<p>If your file is too large to email, upload it to Google Drive and share the link.</p>
+
+</div>
+
+<script>
+function generateSessionCode(timestamp) {
+  // Encode timestamp as base36, prefix with 'AH-'
+  // This looks like a random session ID but encodes the exact start time
+  var encoded = timestamp.toString(36).toUpperCase();
+  return 'AH-' + encoded;
+}
+
+function decodeSessionCode(code) {
+  // Strip prefix and decode
+  var encoded = code.replace('AH-', '');
+  return parseInt(encoded, 36);
+}
+
+function formatTime(seconds) {
+  var m = Math.floor(seconds / 60);
+  var s = seconds % 60;
+  return m.toString().padStart(2, '0') + ':' + s.toString().padStart(2, '0');
+}
+
+function startAssessment() {
+  var now = Date.now();
+  var sessionCode = generateSessionCode(now);
+  var totalSeconds = 40 * 60;
+
+  // Hide gate, show assessment and timer
+  document.getElementById('start-gate').style.display = 'none';
+  document.getElementById('timer-bar').style.display = 'block';
+  document.getElementById('assessment').style.display = 'block';
+
+  // Set session code everywhere
+  document.getElementById('session-code-display').textContent = sessionCode;
+  var inlines = document.querySelectorAll('.session-code-inline');
+  for (var i = 0; i < inlines.length; i++) {
+    inlines[i].textContent = sessionCode;
+  }
+
+  // Start countdown
+  var remaining = totalSeconds;
+  var timerEl = document.getElementById('timer-display');
+
+  var interval = setInterval(function() {
+    remaining--;
+    timerEl.textContent = formatTime(remaining);
+
+    if (remaining <= 300 && remaining > 60) {
+      timerEl.className = 'warning';
+    } else if (remaining <= 60) {
+      timerEl.className = 'danger';
+    }
+
+    if (remaining <= 0) {
+      clearInterval(interval);
+      timerEl.textContent = 'TIME UP';
+      timerEl.className = 'danger';
+    }
+  }, 1000);
+
+  // Scroll to top of assessment
+  window.scrollTo(0, 0);
+}
+</script>
+
+</body>
+</html>

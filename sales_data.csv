@@ -1,0 +1,487 @@
+date,store_id,product,category,units_sold,unit_price,revenue,region
+2025-10-07,S002,Instant Coffee (200g),Beverage,21,174.7,,Addis Ababa
+2025-07-10,S003,Notebook (pack),Stationery,12,104.11,,Dire Dawa
+2025-11-17,S003,Toothpaste,Personal Care,30,56.08,1682.4,Dire Dawa
+2025-07-07,S003,Rice (5kg),Food,16,377.32,6037.12,Dire Dawa
+2025-12-11,S006,Biscuits (box),Food,26,55.55,,Hawassa
+2025-12-17,S007,Biscuits (box),Food,2,70.64,141.28,Bahir Dar
+2025-09-09,S004,Cooking Oil (3L),Food,30,412.86,,Dire Dawa
+2025-09-30,S007,Notebook (pack),Stationery,,69.29,,Bahir Dar
+2025-07-28,S003,Bottled Water (pack),Beverage,14,106.91,1496.74,Dire Dawa
+2025-09-21,S005,Rice (5kg),Food,37,334.61,12380.57,Hawassa
+2025-08-12,S003,Laundry Soap,Household,4,,310.16,Dire Dawa
+2025-07-10,S008,Laundry Soap,Household,30,52.98,1589.4,Bahir Dar
+2025-08-09,S003,Notebook (pack),Stationery,25,89.82,2245.5,Dire Dawa
+2025-07-12,S001,Sugar (1kg),Food,31,114.25,3541.75,Addis Ababa
+2025-08-07,S007,Sugar (1kg),Food,24,77.3,1855.2,Bahir Dar
+2025-10-26,S003,Notebook (pack),Stationery,34,68.81,2339.54,Dire Dawa
+2025-07-20,S005,Laundry Soap,Household,21,55.87,1173.27,Hawassa
+2025-09-19,S005,Toothpaste,Personal Care,35,70.93,2482.55,Hawassa
+10/25/2025,S003,Toothpaste,Personal Care,TBD,71.62,2649.94,Dire Dawa
+2025-12-28,S002,Biscuits (box),Food,35,44.07,1542.45,
+2025-12-26,S005,Toothpaste,Personal Care,27,60.09,1622.43,Hawassa
+2025-08-24,S005,Shampoo,Personal Care,9,136.01,1224.09,Hawassa
+2025-10-19,S002,Cooking Oil (3L),Food,36,399.39,14378.04,Addis Ababa
+2025-12-17,S002,Bottled Water (pack),Beverage,27,120.43,3251.61,Addis Ababa
+2025-07-18,S005,Instant Coffee (200g),Beverage,26,220.56,5734.56,Hawassa
+2025-10-24,S005,Biscuits (box),Food,8,67.22,537.76,Hawassa
+2025-07-14,S008,Instant Coffee (200g),Beverage,7,211.0,1477.0,Bahir Dar
+2025-12-15,S004,Bottled Water (pack),Beverage,3,142.49,427.47,Dire Dawa
+2025-08-27,S006,Toothpaste,Personal Care,6,90.8,544.8,Hawassa
+2025-12-14,S008,Bottled Water (pack),Beverage,,100.89,,Bahir Dar
+2025-11-04,S007,Shampoo,Personal Care,29,153.25,4444.25,Bahir Dar
+2025-11-21,S006,Biscuits (box),Food,5,48.85,244.25,Hawassa
+12/11/2025,S006,Cooking Oil (3L),Food,31,374.48,11608.88,Hawassa
+2025-11-03,S002,Shampoo,Personal Care,22,147.84,3252.48,Addis Ababa
+2025-08-27,S001,Rice (5kg),Food,30,476.56,14296.8,Addis Ababa
+2025-07-16,S002,Shampoo,Personal Care,27,122.54,3308.58,Addis Ababa
+2025-08-26,S001,Cooking Oil (3L),Food,4,,1516.4,Addis Ababa
+2025-09-01,S005,Biscuits (box),Food,36,54.76,1971.36,Hawassa
+2025-11-16,S001,Instant Coffee (200g),Beverage,,156.29,5939.02,Addis Ababa
+2025-08-15,S007,Rice (5kg),Food,22,348.7,7671.4,Bahir Dar
+2025-09-13,S005,Biscuits (box),Food,33,50.69,1672.77,Hawassa
+2025-10-02,S005,Sugar (1kg),Food,31,89.13,2763.03,Hawassa
+2025-07-31,S001,Shampoo,Personal Care,12,179.76,2157.12,Addis Ababa
+09/06/2025,S006,Notebook (pack),Stationery,26,,2035.8,Hawassa
+2025-10-21,S002,Toothpaste,Personal Care,1,91.42,91.42,Addis Ababa
+2025-07-17,S007,Notebook (pack),Stationery,30,,2296.2,Bahir Dar
+2025-12-31,S006,Instant Coffee (200g),Beverage,9,257.29,2315.61,Hawassa
+2025-07-07,S002,Instant Coffee (200g),Beverage,39,210.96,8227.44,Addis Ababa
+2025-10-06,S003,Notebook (pack),Stationery,7,75.83,530.81,Dire Dawa
+2025-11-10,S002,Bottled Water (pack),Beverage,11,95.03,1045.33,Addis Ababa
+2025-08-31,S005,Shampoo,Personal Care,13,192.32,2500.16,Hawassa
+2025-07-22,S008,Cooking Oil (3L),Food,35,416.92,14592.2,Bahir Dar
+2025-10-03,S005,Cooking Oil (3L),Food,6,381.79,2290.74,Hawassa
+2025-10-17,S004,Toothpaste,Personal Care,,85.21,1107.73,Dire Dawa
+2025-08-23,S008,Bottled Water (pack),Beverage,5,139.88,,Bahir Dar
+2025-10-15,S002,Cooking Oil (3L),Food,10,396.38,3963.8,Addis Ababa
+2025-10-17,S006,Instant Coffee (200g),Beverage,18,227.31,4091.58,Hawassa
+2025-09-02,S004,Rice (5kg),Food,16,419.41,6710.56,Dire Dawa
+2025-10-16,S003,Laundry Soap,Household,9,77.05,693.45,Dire Dawa
+09/14/2025,S002,Toothpaste,Personal Care,34,85.83,2918.22,
+2025-09-02,S005,Toothpaste,Personal Care,16,74.38,1190.08,Hawassa
+2025-10-06,S002,Instant Coffee (200g),Beverage,39,,9485.58,Addis Ababa
+2025-12-12,S001,Rice (5kg),Food,26,479.77,12474.02,Addis Ababa
+2025-08-23,S003,Notebook (pack),Stationery,,106.44,2128.8,
+2025-11-21,S004,Biscuits (box),Food,25,60.84,1521.0,Dire Dawa
+2025-08-22,S007,Notebook (pack),Stationery,38,105.24,3999.12,Bahir Dar
+2025-07-09,S006,Cooking Oil (3L),Food,18,351.98,6335.64,Hawassa
+2025-07-08,S008,Toothpaste,Personal Care,20,66.59,1331.8,Bahir Dar
+2025-11-28,S003,Instant Coffee (200g),Beverage,31,,8052.25,Dire Dawa
+2025-11-28,S004,Laundry Soap,Household,34,47.03,1599.02,Dire Dawa
+2025-08-31,S004,Biscuits (box),Food,4,54.12,216.48,Dire Dawa
+2025-08-20,S007,Cooking Oil (3L),Food,10,356.24,3562.4,Bahir Dar
+2025-07-27,S003,Instant Coffee (200g),Beverage,32,,6248.96,Dire Dawa
+2025-10-13,S008,Sugar (1kg),Food,16,109.83,1757.28,Bahir Dar
+2025-08-18,S003,Shampoo,Personal Care,30,199.68,5990.4,Dire Dawa
+2025-11-20,S001,Biscuits (box),Food,36,78.26,2817.36,Addis Ababa
+2025-10-05,S007,Cooking Oil (3L),Food,35,375.58,,Bahir Dar
+2025-11-20,S006,Cooking Oil (3L),Food,37,386.76,14310.12,Hawassa
+2025-11-25,S007,Notebook (pack),Stationery,,69.29,2425.15,Bahir Dar
+2025-09-10,S006,Shampoo,Personal Care,21,196.02,4116.42,Hawassa
+2025-07-16,S003,Toothpaste,Personal Care,21,63.29,1329.09,Dire Dawa
+2025-10-04,S008,Cooking Oil (3L),Food,34,360.35,12251.9,Bahir Dar
+2025-11-30,S008,Bottled Water (pack),Beverage,7,122.2,855.4,Bahir Dar
+2025-11-15,S006,Rice (5kg),Food,17,338.45,5753.65,Hawassa
+2025-09-28,S004,Cooking Oil (3L),Food,3,389.37,1168.11,Dire Dawa
+2025-12-27,S002,Biscuits (box),Food,35,65.4,2289.0,Addis Ababa
+2025-11-23,S005,Shampoo,Personal Care,20,129.95,5865.6,Hawassa
+07/21/2025,S008,Instant Coffee (200g),Beverage,13,,2082.21,Bahir Dar
+2025-10-23,S005,Rice (5kg),Food,11,441.41,4855.51,Hawassa
+2025-11-22,S007,Cooking Oil (3L),Food,2,299.86,599.72,Bahir Dar
+2025-09-09,S001,Toothpaste,Personal Care,6,92.92,557.52,Addis Ababa
+2025-07-21,S003,Sugar (1kg),Food,10,87.72,877.2,Dire Dawa
+07/12/2025,S008,Toothpaste,Personal Care,25,59.99,1499.75,Bahir Dar
+2025-08-16,S005,Instant Coffee (200g),Beverage,21,161.29,3387.09,Hawassa
+2025-08-10,S008,Shampoo,Personal Care,28,120.05,3361.4,Bahir Dar
+2025-08-13,S002,Bottled Water (pack),Beverage,,120.93,4837.2,Addis Ababa
+2025-08-15,S005,Rice (5kg),Food,9,433.28,3899.52,Hawassa
+2025-07-30,S001,Instant Coffee (200g),Beverage,11,221.28,2434.08,Addis Ababa
+2025-10-22,S007,Bottled Water (pack),Beverage,33,102.93,3396.69,Bahir Dar
+2025-12-30,S003,Instant Coffee (200g),Beverage,8,205.96,1647.68,Dire Dawa
+2025-10-19,S002,Bottled Water (pack),Beverage,38,130.69,4966.22,Addis Ababa
+2025-09-08,S005,Instant Coffee (200g),Beverage,-12,188.61,-2263.32,Hawassa
+2025-09-09,S005,Cooking Oil (3L),Food,35,360.29,12610.15,Hawassa
+2025-10-11,S001,Sugar (1kg),Food,25,95.84,2396.0,Addis Ababa
+2025-09-28,S004,Cooking Oil (3L),Food,3,389.37,1168.11,Dire Dawa
+2025-07-10,S007,Shampoo,Personal Care,19,134.9,2563.1,Bahir Dar
+2025-10-10,S006,Sugar (1kg),Food,19,90.97,1728.43,
+12/15/2025,S002,Shampoo,Personal Care,-18,169.25,-3046.5,Addis Ababa
+2025-09-19,S005,Laundry Soap,Household,2,83.42,166.84,Hawassa
+2025-10-10,S006,Rice (5kg),Food,29,421.46,12222.34,Hawassa
+2025-07-24,S004,Sugar (1kg),Food,31,97.35,,Dire Dawa
+2025-12-25,S008,Bottled Water (pack),Beverage,5,92.79,463.95,Bahir Dar
+2025-09-19,S005,Laundry Soap,Household,21,71.79,1507.59,Hawassa
+2025-10-17,S005,Rice (5kg),Food,9,320.57,2885.13,Hawassa
+2025-11-13,S003,Rice (5kg),Food,6,473.72,2842.32,Dire Dawa
+2025-07-15,S001,Sugar (1kg),Food,28,79.55,2227.4,Addis Ababa
+2025-08-07,S003,Toothpaste,Personal Care,12,65.03,780.36,Dire Dawa
+2025-08-05,S004,Shampoo,Personal Care,36,122.1,4395.6,Dire Dawa
+2025-08-14,S002,Sugar (1kg),Food,29,75.15,2179.35,Addis Ababa
+2025-10-16,S004,Sugar (1kg),Food,37,119.74,4430.38,Dire Dawa
+2025-10-31,S004,Biscuits (box),Food,26,68.15,1771.9,Dire Dawa
+2025-07-10,S003,Toothpaste,Personal Care,22,93.61,2059.42,Dire Dawa
+2025-12-25,S007,Cooking Oil (3L),Food,35,399.25,13973.75,Bahir Dar
+2025-08-11,S005,Cooking Oil (3L),Food,20,361.02,7220.4,Hawassa
+08/31/2025,S007,Laundry Soap,Household,27,79.24,2139.48,Bahir Dar
+2025-07-18,S002,Laundry Soap,Household,37,61.15,2262.55,Addis Ababa
+2025-08-06,S004,Shampoo,Personal Care,30,171.03,,Dire Dawa
+2025-10-12,S001,Instant Coffee (200g),Beverage,40,168.91,6756.4,Addis Ababa
+2025-12-26,S008,Rice (5kg),Food,8,409.18,3273.44,Bahir Dar
+2025-09-28,S002,Shampoo,Personal Care,8,189.22,1513.76,Addis Ababa
+2025-11-21,S004,Shampoo,Personal Care,22,136.71,3007.62,Dire Dawa
+2025-08-28,S004,Rice (5kg),Food,26,425.61,11065.86,Dire Dawa
+2025-12-10,S005,Sugar (1kg),Food,40,109.38,4375.2,Hawassa
+2025-11-26,S008,Sugar (1kg),Food,31,99.56,3086.36,Bahir Dar
+2025-08-31,S007,Toothpaste,Personal Care,9,68.27,,Bahir Dar
+2025-07-04,S005,Shampoo,Personal Care,22,158.3,3482.6,Hawassa
+2025-07-29,S008,Biscuits (box),Food,33,61.44,2027.52,Bahir Dar
+2025-07-06,S005,Biscuits (box),Food,12,41.61,499.32,Hawassa
+2025-07-11,S007,Rice (5kg),Food,5,393.56,1967.8,Bahir Dar
+2025-07-01,S005,Toothpaste,Personal Care,33,85.48,2820.84,Hawassa
+2025-08-07,S005,Laundry Soap,Household,10,51.94,519.4,Hawassa
+12/18/2025,S005,Rice (5kg),Food,39,355.28,13855.92,Hawassa
+2025-11-28,S007,Toothpaste,Personal Care,20,58.15,1163.0,Bahir Dar
+2025-12-06,S004,Toothpaste,Personal Care,29,70.22,2036.38,Dire Dawa
+2025-10-25,S006,Sugar (1kg),Food,,95.36,1335.04,Hawassa
+2025-08-28,S005,Cooking Oil (3L),Food,7,399.74,2798.18,Hawassa
+2025-12-27,S002,Laundry Soap,Household,21,45.76,960.96,Addis Ababa
+2025-10-29,S003,Shampoo,Personal Care,1,155.89,155.89,Dire Dawa
+2025-10-14,S004,Notebook (pack),Stationery,40,85.09,3403.6,Dire Dawa
+2025-11-19,S006,Bottled Water (pack),Beverage,35,112.84,3949.4,Hawassa
+2025-11-15,S004,Instant Coffee (200g),Beverage,22,197.44,4343.68,Dire Dawa
+2025-10-25,S002,Laundry Soap,Household,38,81.96,3114.48,Addis Ababa
+2025-12-06,S001,Cooking Oil (3L),Food,28,318.09,8906.52,Addis Ababa
+2025-10-29,S005,Rice (5kg),Food,19,357.04,6783.76,
+2025-10-08,S008,Rice (5kg),Food,24,421.71,10121.04,Bahir Dar
+2025-07-27,S002,Biscuits (box),Food,2,56.88,113.76,Addis Ababa
+07/25/2025,S003,Sugar (1kg),Food,16,101.26,1620.16,Dire Dawa
+2025-12-19,S007,Toothpaste,Personal Care,24,69.47,1667.28,Bahir Dar
+2025-12-13,S001,Cooking Oil (3L),Food,15,371.32,5569.8,Addis Ababa
+2025-10-02,S003,Laundry Soap,Household,26,69.1,1796.6,Dire Dawa
+2025-11-06,S003,Biscuits (box),Food,10,77.66,1061.68,Dire Dawa
+2025-10-24,S004,Biscuits (box),Food,34,41.73,1418.82,Dire Dawa
+2025-12-24,S003,Laundry Soap,Household,31,53.66,1663.46,Dire Dawa
+2025-12-14,S001,Cooking Oil (3L),Food,25,336.74,8418.5,Addis Ababa
+2025-08-09,S007,Notebook (pack),Stationery,,63.7,2484.3,Bahir Dar
+09/16/2025,S005,Biscuits (box),Food,33,42.25,,Hawassa
+08/25/2025,S004,Instant Coffee (200g),Beverage,39,235.18,9172.02,Dire Dawa
+10/29/2025,S006,Laundry Soap,Household,27,59.83,1615.41,Hawassa
+2025-10-07,S004,Shampoo,Personal Care,22,180.3,3966.6,Dire Dawa
+2025-08-24,S006,Bottled Water (pack),Beverage,39,110.42,4306.38,Hawassa
+2025-12-07,S006,Biscuits (box),Food,2,41.65,83.3,Hawassa
+2025-11-28,S005,Cooking Oil (3L),Food,19,396.57,7534.83,
+2025-10-18,S004,Shampoo,Personal Care,19,141.48,2688.12,Dire Dawa
+09/10/2025,S001,Sugar (1kg),Food,21,126.08,2647.68,Addis Ababa
+2025-08-07,S002,Sugar (1kg),Food,38,90.13,3424.94,Addis Ababa
+2025-12-08,S005,Toothpaste,Personal Care,10,79.36,793.6,Hawassa
+2025-08-24,S001,Rice (5kg),Food,16,445.89,7134.24,Addis Ababa
+2025-07-22,S002,Notebook (pack),Stationery,24,64.83,1555.92,Addis Ababa
+2025-08-28,S006,Laundry Soap,Household,40,70.46,2818.4,
+2025-12-12,S007,Toothpaste,Personal Care,27,67.75,1829.25,Bahir Dar
+2025-12-12,S005,Laundry Soap,Household,27,75.68,2043.36,Hawassa
+2025-09-26,S005,Sugar (1kg),Food,22,86.84,1910.48,Hawassa
+2025-08-20,S007,Shampoo,Personal Care,25,128.53,3213.25,Bahir Dar
+2025-11-15,S002,Cooking Oil (3L),Food,23,387.65,8915.95,Addis Ababa
+2025-07-29,S007,Biscuits (box),Food,2,52.31,104.62,Bahir Dar
+2025-09-25,S002,Laundry Soap,Household,35,52.66,1843.1,Addis Ababa
+2025-07-29,S006,Sugar (1kg),Food,17,115.21,1958.57,Hawassa
+2025-09-14,S006,Notebook (pack),Stationery,9,68.78,619.02,Hawassa
+2025-11-15,S005,Toothpaste,Personal Care,9,,745.65,
+2025-12-21,S003,Rice (5kg),Food,39,342.84,13370.76,Dire Dawa
+2025-10-20,S004,Cooking Oil (3L),Food,40,327.68,13107.2,Dire Dawa
+2025-10-18,S003,Shampoo,Personal Care,17,134.54,2287.18,Dire Dawa
+2025-09-23,S002,Toothpaste,Personal Care,15,91.77,1376.55,Addis Ababa
+2025-12-09,S004,Sugar (1kg),Food,1,92.09,92.09,Dire Dawa
+2025-09-28,S002,Laundry Soap,Household,-11,59.78,-657.58,Addis Ababa
+2025-10-26,S001,Bottled Water (pack),Beverage,13,102.1,1327.3,Addis Ababa
+2025-11-25,S003,Biscuits (box),Food,22,74.1,1630.2,Dire Dawa
+2025-08-22,S008,Cooking Oil (3L),Food,29,405.84,11769.36,Bahir Dar
+12/06/2025,S007,Sugar (1kg),Food,,120.19,1923.04,Bahir Dar
+2025-12-03,S006,Notebook (pack),Stationery,31,95.1,2948.1,Hawassa
+2025-08-31,S004,Biscuits (box),Food,23,61.06,1404.38,Dire Dawa
+2025-07-21,S006,Shampoo,Personal Care,31,172.48,5346.88,Hawassa
+2025-07-14,S005,Biscuits (box),Food,,52.5,367.5,Hawassa
+2025-12-08,S006,Sugar (1kg),Food,31,,3074.89,Hawassa
+2025-08-16,S006,Sugar (1kg),Food,27,103.1,2783.7,Hawassa
+11/24/2025,S001,Bottled Water (pack),Beverage,16,129.22,2067.52,Addis Ababa
+07/13/2025,S001,Cooking Oil (3L),Food,30,367.67,11030.1,Addis Ababa
+2025-09-01,S007,Biscuits (box),Food,12,67.27,807.24,Bahir Dar
+2025-10-05,S007,Laundry Soap,Household,16,48.04,768.64,Bahir Dar
+2025-10-30,S007,Notebook (pack),Stationery,10,109.42,1094.2,Bahir Dar
+2025-09-26,S006,Bottled Water (pack),Beverage,13,126.6,1645.8,Hawassa
+2025-12-21,S007,Shampoo,Personal Care,18,131.37,2364.66,Bahir Dar
+2025-12-16,S008,Rice (5kg),Food,36,321.06,11558.16,Bahir Dar
+2025-09-01,S008,Toothpaste,Personal Care,22,81.18,1785.96,Bahir Dar
+2025-10-15,S003,Notebook (pack),Stationery,14,72.14,1009.96,Dire Dawa
+2025-08-27,S002,Instant Coffee (200g),Beverage,36,152.31,5483.16,Addis Ababa
+2025-07-21,S008,Toothpaste,Personal Care,5,83.15,415.75,Bahir Dar
+2025-11-13,S004,Notebook (pack),Stationery,22,80.99,1781.78,Dire Dawa
+2025-07-24,S004,Cooking Oil (3L),Food,8,344.6,2756.8,Dire Dawa
+2025-10-25,S006,Toothpaste,Personal Care,10,71.77,717.7,Hawassa
+2025-09-02,S003,Cooking Oil (3L),Food,25,287.08,7177.0,Dire Dawa
+2025-07-17,S004,Biscuits (box),Food,21,75.05,1576.05,Dire Dawa
+2025-08-17,S007,Shampoo,Personal Care,33,164.56,5430.48,Bahir Dar
+10/16/2025,S005,Cooking Oil (3L),Food,35,345.84,12104.4,Hawassa
+2025-12-05,S005,Biscuits (box),Food,33,53.45,1763.85,Hawassa
+2025-07-22,S001,Laundry Soap,Household,18,56.68,1020.24,Addis Ababa
+2025-08-08,S003,Instant Coffee (200g),Beverage,29,243.99,7075.71,Dire Dawa
+2025-10-13,S004,Cooking Oil (3L),Food,,293.57,8219.96,Dire Dawa
+2025-08-22,S005,Laundry Soap,Household,17,75.69,1286.73,Hawassa
+2025-07-11,S008,Toothpaste,Personal Care,28,63.74,1784.72,Bahir Dar
+2025-08-06,S002,Rice (5kg),Food,20,346.55,6931.0,Addis Ababa
+2025-09-20,S008,Toothpaste,Personal Care,5,56.44,282.2,Bahir Dar
+2025-10-09,S006,Cooking Oil (3L),Food,13,410.49,5336.37,Hawassa
+2025-12-13,S003,Toothpaste,Personal Care,19,61.67,1171.73,Dire Dawa
+2025-09-21,S004,Shampoo,Personal Care,26,145.13,3773.38,Dire Dawa
+2025-07-19,S003,Instant Coffee (200g),Beverage,29,220.66,6399.14,Dire Dawa
+2025-07-16,S008,Cooking Oil (3L),Food,22,393.54,8657.88,Bahir Dar
+07/26/2025,S006,Toothpaste,Personal Care,23,91.07,2094.61,Hawassa
+2025-12-31,S003,Bottled Water (pack),Beverage,40,115.75,4630.0,Dire Dawa
+2025-10-30,S008,Laundry Soap,Household,,75.24,1429.56,Bahir Dar
+2025-10-11,S007,Toothpaste,Personal Care,24,32000.0,768000.0,Bahir Dar
+2025-12-09,S004,Notebook (pack),Stationery,16,84.72,1355.52,Dire Dawa
+2025-12-04,S001,Biscuits (box),Food,26,79.34,2062.84,Addis Ababa
+2025-08-29,S001,Cooking Oil (3L),Food,31,337.86,10473.66,Addis Ababa
+2025-08-01,S007,Instant Coffee (200g),Beverage,28,246.1,6890.8,Bahir Dar
+2025-09-15,S007,Sugar (1kg),Food,31,116.49,3611.19,Bahir Dar
+2025-07-05,S005,Laundry Soap,Household,36,78.4,2822.4,Hawassa
+2025-12-31,S008,Toothpaste,Personal Care,27,71.43,1928.61,Bahir Dar
+2025-08-26,S006,Sugar (1kg),Food,8,79.2,633.6,Hawassa
+2025-12-29,S002,Toothpaste,Personal Care,20,76.69,1533.8,Addis Ababa
+2025-12-18,S004,Laundry Soap,Household,39,72.21,2816.19,Dire Dawa
+2025-10-21,S008,Instant Coffee (200g),Beverage,3,157.39,472.17,Bahir Dar
+2025-12-28,S004,Shampoo,Personal Care,23,145.36,3343.28,Dire Dawa
+2025-11-07,S005,Rice (5kg),Food,20,365.25,7305.0,Hawassa
+2025-07-10,S004,Bottled Water (pack),Beverage,4,111.42,445.68,Dire Dawa
+2025-10-25,S007,Notebook (pack),Stationery,21,96.48,2026.08,Bahir Dar
+2025-11-19,S007,Shampoo,Personal Care,13,194.63,3955.43,Bahir Dar
+2025-07-24,S008,Instant Coffee (200g),Beverage,35,243.51,8522.85,Bahir Dar
+10/14/2025,S003,Laundry Soap,Household,10,47.72,477.2,Dire Dawa
+08/30/2025,S005,Laundry Soap,Household,10,77.26,772.6,Hawassa
+2025-12-11,S002,Rice (5kg),Food,16,438.65,7018.4,Addis Ababa
+2025-10-06,S003,Biscuits (box),Food,26,62.76,1631.76,
+2025-11-03,S008,Rice (5kg),Food,15,334.89,5023.35,Bahir Dar
+10/10/2025,S003,Bottled Water (pack),Beverage,-5,117.43,-587.15,Dire Dawa
+2025-08-24,S003,Biscuits (box),Food,16,63.05,1008.8,Dire Dawa
+2025-11-09,S003,Notebook (pack),Stationery,15,64.59,968.85,Dire Dawa
+2025-10-27,S004,Notebook (pack),Stationery,12,91.49,,Dire Dawa
+2025-07-28,S008,Shampoo,Personal Care,6,125.88,755.28,Bahir Dar
+2025-07-29,S002,Sugar (1kg),Food,24,105.01,2520.24,Addis Ababa
+2025-10-17,S003,Bottled Water (pack),Beverage,5,117.76,588.8,Dire Dawa
+2025-09-16,S001,Notebook (pack),Stationery,40,76.61,3064.4,Addis Ababa
+2025-10-31,S004,Biscuits (box),Food,26,68.15,1771.9,Dire Dawa
+2025-09-25,S007,Sugar (1kg),Food,9,121.23,1091.07,Bahir Dar
+09/27/2025,S003,Bottled Water (pack),Beverage,8,101.31,810.48,Dire Dawa
+2025-09-17,S008,Instant Coffee (200g),Beverage,7,233.75,1636.25,Bahir Dar
+2025-12-23,S007,Bottled Water (pack),Beverage,4,117.21,468.84,Bahir Dar
+2025-09-25,S001,Instant Coffee (200g),Beverage,,157.25,1100.75,Addis Ababa
+2025-11-03,S008,Shampoo,Personal Care,23,133.46,3069.58,Bahir Dar
+2025-12-29,S005,Shampoo,Personal Care,24,185.26,10674.14,Hawassa
+2025-10-25,S005,Notebook (pack),Stationery,36,94.83,3413.88,Hawassa
+2025-10-08,S007,Toothpaste,Personal Care,35,84.9,2971.5,Bahir Dar
+2025-07-14,S005,Shampoo,Personal Care,5,129.13,645.65,Hawassa
+2025-10-20,S005,Rice (5kg),Food,26,332.01,8632.26,
+2025-11-15,S002,Shampoo,Personal Care,17,149.49,2541.33,Addis Ababa
+2025-12-24,S006,Cooking Oil (3L),Food,7,341.14,2387.98,Hawassa
+2025-11-25,S007,Biscuits (box),Food,27,56.18,1516.86,Bahir Dar
+2025-09-01,S002,Bottled Water (pack),Beverage,16,142.9,2286.4,Addis Ababa
+2025-11-29,S002,Sugar (1kg),Food,16,92.23,1475.68,Addis Ababa
+2025-10-15,S005,Sugar (1kg),Food,15,85.79,1286.85,Hawassa
+2025-08-27,S005,Sugar (1kg),Food,4,119.32,477.28,Hawassa
+2025-12-25,S003,Shampoo,Personal Care,24,123.5,2964.0,Dire Dawa
+2025-11-18,S008,Sugar (1kg),Food,31,115.9,3592.9,Bahir Dar
+2025-10-21,S001,Sugar (1kg),Food,,78.7,1888.8,Addis Ababa
+2025-11-28,S007,Bottled Water (pack),Beverage,4,124.12,496.48,
+2025-07-22,S004,Cooking Oil (3L),Food,27,358.13,9669.51,Dire Dawa
+10/01/2025,S005,Cooking Oil (3L),Food,11,332.06,3652.66,Hawassa
+2025-08-24,S003,Shampoo,Personal Care,7,137.94,965.58,Dire Dawa
+2025-07-13,S004,Rice (5kg),Food,15,384.36,5765.4,Dire Dawa
+2025-08-30,S004,Biscuits (box),Food,40,67.57,2702.8,Dire Dawa
+2025-12-21,S002,Sugar (1kg),Food,27,127.95,,Addis Ababa
+2025-11-25,S006,Biscuits (box),Food,21,,1342.32,Hawassa
+2025-11-05,S007,Toothpaste,Personal Care,17,59.71,1015.07,Bahir Dar
+2025-08-26,S004,Sugar (1kg),Food,30,101.3,7033.05,Dire Dawa
+2025-10-10,S002,Instant Coffee (200g),Beverage,30,255.52,7665.6,Addis Ababa
+10/18/2025,S001,Biscuits (box),Food,18,77.16,1388.88,Addis Ababa
+2025-09-17,S005,Instant Coffee (200g),Beverage,32,206.41,6605.12,Hawassa
+2025-07-13,S004,Notebook (pack),Stationery,40,91.95,3678.0,Dire Dawa
+2025-09-06,S001,Cooking Oil (3L),Food,23,363.52,8360.96,Addis Ababa
+2025-08-16,S003,Notebook (pack),Stationery,4,85.14,340.56,Dire Dawa
+2025-09-17,S008,Rice (5kg),Food,26,334.41,8694.66,Bahir Dar
+2025-10-27,S005,Notebook (pack),Stationery,3,65.83,197.49,Hawassa
+2025-08-09,S008,Bottled Water (pack),Beverage,18,120.53,2169.54,Bahir Dar
+2025-08-06,S004,Notebook (pack),Stationery,4,75.03,300.12,Dire Dawa
+2025-11-12,S003,Instant Coffee (200g),Beverage,19,191.01,3629.19,Dire Dawa
+2025-09-25,S003,Biscuits (box),Food,11,55.07,605.77,Dire Dawa
+2025-07-04,S004,Laundry Soap,Household,8,83.48,667.84,Dire Dawa
+2025-11-14,S005,Biscuits (box),Food,21,61.55,1292.55,Hawassa
+2025-08-24,S006,Shampoo,Personal Care,9,135.36,1218.24,Hawassa
+10/14/2025,S008,Rice (5kg),Food,7,427.74,2994.18,Bahir Dar
+2025-11-21,S005,Biscuits (box),Food,38,57.14,2171.32,Hawassa
+2025-11-24,S008,Shampoo,Personal Care,25,181.56,7833.25,Bahir Dar
+2025-07-24,S007,Shampoo,Personal Care,3,166.43,499.29,Bahir Dar
+2025-11-25,S005,Bottled Water (pack),Beverage,26,91.32,2374.32,Hawassa
+2025-12-16,S003,Cooking Oil (3L),Food,3,406.48,1975.29,Dire Dawa
+2025-08-24,S008,Instant Coffee (200g),Beverage,25,,4678.25,Bahir Dar
+2025-07-29,S001,Toothpaste,Personal Care,13,91.12,1184.56,Addis Ababa
+2025-11-22,S004,Cooking Oil (3L),Food,36,396.17,14262.12,Dire Dawa
+2025-09-08,S008,Shampoo,Personal Care,3,126.44,379.32,Bahir Dar
+2025-07-31,S008,Bottled Water (pack),Beverage,33,99.58,3286.14,Bahir Dar
+2025-09-01,S003,Toothpaste,Personal Care,36,61.41,5039.52,Dire Dawa
+2025-08-29,S002,Laundry Soap,Household,35,57.62,2016.7,Addis Ababa
+2025-07-14,S005,Sugar (1kg),Food,32,110.08,3522.56,Hawassa
+2025-12-15,S007,Sugar (1kg),Food,twelve,107.73,646.38,Bahir Dar
+2025-07-03,S005,Biscuits (box),Food,22,64.11,1410.42,Hawassa
+2025-09-10,S005,Laundry Soap,Household,20,,1653.2,Hawassa
+2025-10-18,S007,Rice (5kg),Food,14,432.76,6058.64,Bahir Dar
+2025-11-24,S004,Instant Coffee (200g),Beverage,33,216.55,7146.15,Dire Dawa
+11/17/2025,S005,Biscuits (box),Food,34,79.35,2697.9,Hawassa
+2025-09-01,S003,Toothpaste,Personal Care,36,61.41,5039.52,Dire Dawa
+2025-07-29,S002,Bottled Water (pack),Beverage,24,136.51,3276.24,Addis Ababa
+2025-11-10,S004,Shampoo,Personal Care,30,149.93,11225.28,Dire Dawa
+2025-10-28,S003,Biscuits (box),Food,5,75.37,,Dire Dawa
+2025-10-07,S005,Bottled Water (pack),Beverage,39,133.42,5203.38,Hawassa
+2025-11-02,S003,Laundry Soap,Household,4,56.87,227.48,Dire Dawa
+2025-10-21,S007,Instant Coffee (200g),Beverage,32,257.11,8227.52,Bahir Dar
+2025-10-19,S007,Rice (5kg),Food,13,437.98,5693.74,Bahir Dar
+2025-09-16,S002,Biscuits (box),Food,23,71.31,1640.13,Addis Ababa
+2025-09-09,S007,Bottled Water (pack),Beverage,5,119.05,595.25,Bahir Dar
+2025-07-15,S003,Toothpaste,Personal Care,15,94.74,1421.1,Dire Dawa
+2025-10-03,S004,Shampoo,Personal Care,16,155.58,2489.28,Dire Dawa
+2025-07-25,S007,Instant Coffee (200g),Beverage,22,237.44,5223.68,Bahir Dar
+2025-11-22,S008,Biscuits (box),Food,40,65.72,2628.8,Bahir Dar
+2025-09-06,S004,Rice (5kg),Food,11,413.36,4546.96,Dire Dawa
+2025-10-15,S008,Shampoo,Personal Care,39,136.32,5316.48,Bahir Dar
+2025-11-09,S002,Instant Coffee (200g),Beverage,8,176.59,1412.72,Addis Ababa
+2025-11-14,S001,Notebook (pack),Stationery,2,89.59,179.18,Addis Ababa
+12/18/2025,S005,Instant Coffee (200g),Beverage,,254.9,7901.9,Hawassa
+11/14/2025,S004,Toothpaste,Personal Care,23,77.35,1779.05,Dire Dawa
+2025-09-02,S008,Biscuits (box),Food,30,64.67,1940.1,Bahir Dar
+2025-10-11,S006,Shampoo,Personal Care,,191.97,5567.13,Hawassa
+2025-09-22,S007,Biscuits (box),Food,30,61.22,1836.6,Bahir Dar
+2025-09-06,S003,Shampoo,Personal Care,,164.13,4595.64,Dire Dawa
+2025-11-17,S007,Toothpaste,Personal Care,15,70.17,1052.55,Bahir Dar
+2025-07-04,S006,Bottled Water (pack),Beverage,13,124.07,1612.91,Hawassa
+2025-10-05,S006,Sugar (1kg),Food,34,111.86,3803.24,Hawassa
+2025-11-05,S007,Shampoo,Personal Care,-,131.43,1182.87,Bahir Dar
+2025-09-19,S007,Biscuits (box),Food,8,79.37,634.96,Bahir Dar
+2025-08-02,S008,Toothpaste,Personal Care,34,61.61,2094.74,Bahir Dar
+2025-09-12,S003,Shampoo,Personal Care,32,165.25,5288.0,Dire Dawa
+2025-09-17,S008,Biscuits (box),Food,11,68.71,755.81,Bahir Dar
+2025-09-14,S006,Cooking Oil (3L),Food,5,345.57,1727.85,Hawassa
+2025-11-21,S004,Instant Coffee (200g),Beverage,5,210.85,1054.25,Dire Dawa
+2025-11-02,S003,Laundry Soap,Household,36,77.61,2793.96,Dire Dawa
+2025-11-18,S002,Rice (5kg),Food,35,,14851.9,Addis Ababa
+2025-07-06,S007,Shampoo,Personal Care,N/A,120.47,2770.81,Bahir Dar
+2025-07-26,S004,Laundry Soap,Household,6,55.59,333.54,Dire Dawa
+2025-11-10,S006,Sugar (1kg),Food,36,123.29,4438.44,Hawassa
+2025-11-01,S008,Laundry Soap,Household,10,63.27,632.7,Bahir Dar
+2025-10-27,S005,Rice (5kg),Food,1,383.35,383.35,Hawassa
+2025-07-01,S005,Bottled Water (pack),Beverage,38,102.61,3899.18,Hawassa
+2025-10-11,S001,Shampoo,Personal Care,17,127.04,2159.68,Addis Ababa
+2025-10-10,S002,Instant Coffee (200g),Beverage,30,255.52,7665.6,Addis Ababa
+2025-11-23,S001,Biscuits (box),Food,29,46.14,1338.06,Addis Ababa
+2025-09-16,S008,Cooking Oil (3L),Food,35,293.61,10276.35,Bahir Dar
+2025-09-28,S008,Rice (5kg),Food,23,436.29,10034.67,Bahir Dar
+2025-09-23,S007,Cooking Oil (3L),Food,17,281.48,11081.5,Bahir Dar
+2025-09-22,S007,Rice (5kg),Food,25,366.7,9167.5,Bahir Dar
+2025-11-24,S007,Sugar (1kg),Food,6,111.54,669.24,Bahir Dar
+2025-10-24,S003,Shampoo,Personal Care,21,199.78,4195.38,Dire Dawa
+2025-08-08,S003,Instant Coffee (200g),Beverage,21,252.45,11070.69,Dire Dawa
+09/14/2025,S006,Biscuits (box),Food,5,47.69,238.45,Hawassa
+2025-11-21,S007,Biscuits (box),Food,16,69.98,1119.68,Bahir Dar
+2025-10-01,S008,Shampoo,Personal Care,14,180.8,,Bahir Dar
+2025-10-27,S006,Shampoo,Personal Care,33,169.01,5577.33,Hawassa
+2025-09-01,S008,Biscuits (box),Food,5,73.99,369.95,Bahir Dar
+2025-12-08,S005,Laundry Soap,Household,6,,373.02,Hawassa
+2025-10-14,S004,Bottled Water (pack),Beverage,7,99.55,696.85,Dire Dawa
+2025-12-12,S008,Sugar (1kg),Food,30,121.81,3654.3,Bahir Dar
+2025-08-19,S006,Instant Coffee (200g),Beverage,10,230.01,2300.1,Hawassa
+2025-11-07,S008,Instant Coffee (200g),Beverage,40,156.65,6266.0,Bahir Dar
+07/03/2025,S008,Bottled Water (pack),Beverage,11,130.66,1437.26,Bahir Dar
+2025-09-23,S005,Cooking Oil (3L),Food,28,391.91,10973.48,Hawassa
+2025-08-03,S005,Shampoo,Personal Care,,190.47,6095.04,Hawassa
+2025-12-01,S003,Cooking Oil (3L),Food,27,318.67,8604.09,Dire Dawa
+2025-10-03,S003,Biscuits (box),Food,8,64.29,514.32,Dire Dawa
+12/17/2025,S006,Cooking Oil (3L),Food,22,350.83,7718.26,Hawassa
+2025-09-27,S005,Notebook (pack),Stationery,30,94.52,2835.6,Hawassa
+2025-11-23,S007,Instant Coffee (200g),Beverage,21,153.16,3216.36,Bahir Dar
+2025-10-31,S007,Instant Coffee (200g),Beverage,30,255.24,7657.2,Bahir Dar
+2025-07-22,S005,Laundry Soap,Household,6,73.52,441.12,Hawassa
+2025-08-26,S003,Rice (5kg),Food,,361.72,13745.36,Dire Dawa
+2025-11-10,S003,Bottled Water (pack),Beverage,21,99.88,2097.48,Dire Dawa
+2025-08-11,S008,Notebook (pack),Stationery,36,73.5,2646.0,Bahir Dar
+2025-09-13,S008,Biscuits (box),Food,21,71.28,1496.88,Bahir Dar
+2025-10-05,S001,Cooking Oil (3L),Food,38,306.34,11640.92,
+2025-08-05,S001,Toothpaste,Personal Care,11,94.12,1035.32,Addis Ababa
+2025-11-17,S008,Sugar (1kg),Food,-35,125.43,-4390.05,Bahir Dar
+2025-07-05,S006,Cooking Oil (3L),Food,7,328.27,2297.89,Hawassa
+2025-08-22,S005,Toothpaste,Personal Care,4,74.54,298.16,Hawassa
+2025-10-01,S005,Laundry Soap,Household,37,47.32,1750.84,Hawassa
+2025-09-24,S002,Biscuits (box),Food,23,66.54,1530.42,Addis Ababa
+2025-10-21,S001,Biscuits (box),Food,9,54.59,491.31,Addis Ababa
+2025-12-24,S003,Bottled Water (pack),Beverage,18,99.54,1791.72,Dire Dawa
+2025-12-31,S006,Instant Coffee (200g),Beverage,9,257.29,2315.61,Hawassa
+2025-12-28,S005,Cooking Oil (3L),Food,19,369.42,7018.98,Hawassa
+2025-08-11,S001,Biscuits (box),Food,2,52.97,105.94,Addis Ababa
+2025-07-12,S006,Rice (5kg),Food,24,366.94,8806.56,Hawassa
+2025-08-29,S001,Toothpaste,Personal Care,35,,2203.25,Addis Ababa
+2025-08-15,S007,Rice (5kg),Food,22,348.7,7671.4,Bahir Dar
+2025-09-24,S003,Rice (5kg),Food,22,376.37,8280.14,Dire Dawa
+2025-09-28,S002,Sugar (1kg),Food,26,129.61,3369.86,Addis Ababa
+2025-08-25,S007,Shampoo,Personal Care,27,191.05,5158.35,Bahir Dar
+2025-07-22,S003,Rice (5kg),Food,29,359.64,10429.56,Dire Dawa
+2025-10-28,S005,Toothpaste,Personal Care,1,89.43,89.43,Hawassa
+2025-07-18,S002,Biscuits (box),Food,39,41.34,1612.26,Addis Ababa
+2025-09-08,S008,Shampoo,Personal Care,38,154.85,5884.3,Bahir Dar
+11/25/2025,S004,Bottled Water (pack),Beverage,28,92.66,2594.48,Dire Dawa
+2025-12-11,S007,Notebook (pack),Stationery,6,85.76,514.56,Bahir Dar
+2025-10-01,S002,Toothpaste,Personal Care,33,76.76,2533.08,Addis Ababa
+2025-09-07,S005,Bottled Water (pack),Beverage,5,119.59,597.95,Hawassa
+2025-11-19,S005,Cooking Oil (3L),Food,9,411.45,3703.05,Hawassa
+2025-07-16,S001,Cooking Oil (3L),Food,4,412.33,1649.32,Addis Ababa
+2025-09-21,S008,Shampoo,Personal Care,14,155.37,2175.18,Bahir Dar
+2025-11-22,S001,Biscuits (box),Food,19,69.81,1326.39,Addis Ababa
+2025-07-05,S005,Toothpaste,Personal Care,2,94.1,188.2,Hawassa
+2025-12-10,S002,Shampoo,Personal Care,20,133.31,2666.2,Addis Ababa
+2025-09-09,S003,Sugar (1kg),Food,21,88.73,1863.33,
+2025-09-22,S004,Shampoo,Personal Care,32,129.12,4131.84,Dire Dawa
+2025-11-29,S003,Notebook (pack),Stationery,4,87.79,351.16,Dire Dawa
+2025-09-19,S008,Biscuits (box),Food,23,42.14,969.22,Bahir Dar
+08/27/2025,S007,Toothpaste,Personal Care,26,69.63,1810.38,Bahir Dar
+2025-12-19,S002,Biscuits (box),Food,30,77.91,2337.3,Addis Ababa
+2025-12-24,S001,Cooking Oil (3L),Food,15,388.98,5834.7,Addis Ababa
+2025-12-30,S006,Sugar (1kg),Food,19,82.57,1568.83,Hawassa
+2025-08-30,S008,Biscuits (box),Food,,51.4,1490.6,Bahir Dar
+12/24/2025,S002,Toothpaste,Personal Care,23,,1950.86,Addis Ababa
+2025-09-22,S001,Laundry Soap,Household,21,77.87,1635.27,Addis Ababa
+2025-12-03,S007,Cooking Oil (3L),Food,16,388.66,6218.56,Bahir Dar
+2025-12-15,S002,Sugar (1kg),Food,32,127.32,4074.24,Addis Ababa
+2025-12-07,S002,Cooking Oil (3L),Food,33,355.27,11723.91,Addis Ababa
+2025-10-16,S008,Cooking Oil (3L),Food,,340.69,8176.56,Bahir Dar
+2025-12-26,S007,Sugar (1kg),Food,7,80.89,566.23,Bahir Dar
+2025-07-30,S005,Instant Coffee (200g),Beverage,28,162.27,4543.56,Hawassa
+2025-12-26,S004,Bottled Water (pack),Beverage,6,131.04,786.24,Dire Dawa
+2025-07-17,S008,Shampoo,Personal Care,33,182.24,6013.92,Bahir Dar
+2025-07-11,S006,Laundry Soap,Household,7,72.28,505.96,Hawassa
+08/26/2025,S008,Laundry Soap,Household,32,55.92,1789.44,Bahir Dar
+2025-10-05,S008,Cooking Oil (3L),Food,6,368.71,2212.26,Bahir Dar
+08/14/2025,S008,Shampoo,Personal Care,9,170.54,1534.86,Bahir Dar
+2025-10-13,S008,Toothpaste,Personal Care,31,85.33,2645.23,Bahir Dar
+2025-10-13,S003,Cooking Oil (3L),Food,17,345.73,5877.41,Dire Dawa
+2025-09-23,S008,Instant Coffee (200g),Beverage,39,197.37,17758.48,Bahir Dar
+10/27/2025,S008,Rice (5kg),Food,19,329.1,6252.9,Bahir Dar
+2025-07-05,S003,Bottled Water (pack),Beverage,27,,2514.78,Dire Dawa
+2025-07-19,S001,Sugar (1kg),Food,37,83.21,3078.77,Addis Ababa
+2025-09-28,S006,Shampoo,Personal Care,20,169.39,,Hawassa
+2025-09-28,S001,Notebook (pack),Stationery,33,62.66,2067.78,Addis Ababa
+2025-11-30,S001,Biscuits (box),Food,38,43.28,1644.64,Addis Ababa
+2025-09-18,S006,Biscuits (box),Food,4,63.85,255.4,Hawassa
+2025-10-12,S001,Toothpaste,Personal Care,4,73.48,293.92,Addis Ababa
+2025-08-26,S003,Toothpaste,Personal Care,4,74.74,298.96,Dire Dawa
+2025-08-04,S007,Instant Coffee (200g),Beverage,25,259.21,6480.25,Bahir Dar
+2025-07-21,S007,Biscuits (box),Food,32,67.33,2154.56,Bahir Dar
+2025-09-26,S008,Laundry Soap,Household,23,65.84,1514.32,Bahir Dar
+2025-11-26,S002,Rice (5kg),Food,5,387.79,1938.95,Addis Ababa
+2025-12-23,S005,Laundry Soap,Household,28,74.87,2096.36,Hawassa
